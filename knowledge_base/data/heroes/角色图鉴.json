@@ -1,0 +1,1958 @@
+{
+  "schema_version": 1,
+  "game": "万象奇局",
+  "game_version": "2.10-27",
+  "source_date": "2026-12-04",
+  "counts": {
+    "characters": 11,
+    "outfits": 11,
+    "skill_stages": 33
+  },
+  "factions": [
+    {
+      "id": 1001,
+      "name": "玄机",
+      "source_name": "天工城",
+      "hero_tag": "TianGong",
+      "default_outfit_ids": [
+        11001,
+        2001,
+        6001,
+        7001
+      ],
+      "levelup_overrides": [
+        {
+          "id": 10001,
+          "hero_tag": "TianGong",
+          "level": 3,
+          "health_delta_override": null,
+          "event_key": "MAIN_REWARD",
+          "event_id": 28150,
+          "mode": 1,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        },
+        {
+          "id": 11101,
+          "hero_tag": "TianGong",
+          "level": 3,
+          "health_delta_override": null,
+          "event_key": "BONUS_REWARD",
+          "event_id": 0,
+          "mode": 3,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        },
+        {
+          "id": 11102,
+          "hero_tag": "TianGong",
+          "level": 3,
+          "health_delta_override": null,
+          "event_key": "UTILITY_REWARD",
+          "event_id": 0,
+          "mode": 3,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        },
+        {
+          "id": 11103,
+          "hero_tag": "TianGong",
+          "level": 3,
+          "health_delta_override": null,
+          "event_key": "HERO_SPECIAL",
+          "event_id": 0,
+          "mode": 3,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        },
+        {
+          "id": 14007,
+          "hero_tag": "TianGong",
+          "level": 7,
+          "health_delta_override": null,
+          "event_key": "HERO_SPECIAL",
+          "event_id": 28700,
+          "mode": 1,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        },
+        {
+          "id": 14011,
+          "hero_tag": "TianGong",
+          "level": 11,
+          "health_delta_override": null,
+          "event_key": "HERO_SPECIAL",
+          "event_id": 28710,
+          "mode": 1,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        },
+        {
+          "id": 15008,
+          "hero_tag": "TianGong",
+          "level": 11,
+          "health_delta_override": null,
+          "event_key": "UTILITY_REWARD",
+          "event_id": 12130,
+          "mode": 1,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "剑心",
+      "source_name": "沧澜剑宗",
+      "hero_tag": "CangLan",
+      "default_outfit_ids": [
+        12001,
+        2001,
+        6001,
+        7001
+      ],
+      "levelup_overrides": [
+        {
+          "id": 11022,
+          "hero_tag": "CangLan",
+          "level": 11,
+          "health_delta_override": null,
+          "event_key": "UTILITY_REWARD",
+          "event_id": 12110,
+          "mode": 1,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "通宝",
+      "source_name": "玉夜叉",
+      "hero_tag": "WanBao",
+      "default_outfit_ids": [
+        13001,
+        2001,
+        6001,
+        7001
+      ],
+      "levelup_overrides": [
+        {
+          "id": 16001,
+          "hero_tag": "WanBao",
+          "level": 11,
+          "health_delta_override": null,
+          "event_key": "UTILITY_REWARD",
+          "event_id": 12120,
+          "mode": 1,
+          "priority": 100,
+          "enabled": true,
+          "item_tags": [],
+          "check_area": 3,
+          "skip_when_owned": false,
+          "mechanism_skill_ids": []
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": 1,
+      "name": "楮",
+      "faction_id": 1001,
+      "faction": "玄机",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 11001,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_11001",
+          "name": "楮",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_11001",
+          "description": "纸灰飞作白蝴蝶，血染杜鹃笑灯前",
+          "sort_order": 16,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_TIANGONG_CITY",
+            "CLIENT_XIANYI_TAG_MECHANIST"
+          ],
+          "tags": [
+            "玄机",
+            "机关匠师"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940011:2",
+          "content_revision": "hero-content-20261118-card100150-main-11ea1c-chu3-tid-luw-ench-20261124",
+          "skill_stages": [
+            {
+              "skill_id": 3199850,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "纸上团圆",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950031:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199851,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "睹物思人",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950032:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199852,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "魂兮归来",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950033:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "柒",
+      "faction_id": 1001,
+      "faction": "玄机",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 11002,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_11002",
+          "name": "柒",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_11002",
+          "description": "三钱换吉凶，一卦试天下",
+          "sort_order": 17,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_TIANGONG_CITY",
+            "CLIENT_XIANYI_TAG_MECHANIST"
+          ],
+          "tags": [
+            "玄机",
+            "机关匠师"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940007:2",
+          "content_revision": "hero-content-20261118-card100150-main-11ea1c-base-tid-luw-ench-20261124",
+          "skill_stages": [
+            {
+              "skill_id": 3199841,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "天机一线",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950019:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199817,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "借兵法",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950020:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199818,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "借天时",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950021:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "祝诗",
+      "faction_id": 1001,
+      "faction": "玄机",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 11003,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_11003",
+          "name": "祝诗",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_11003",
+          "description": "为民，为愿，千千万万遍。",
+          "sort_order": 18,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_TIANGONG_CITY",
+            "CLIENT_XIANYI_TAG_MECHANIST"
+          ],
+          "tags": [
+            "玄机",
+            "机关匠师"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940005:2",
+          "content_revision": "hero-content-20261118-card100150-main-11ea1c-base-tid-luw-ench-20261124",
+          "skill_stages": [
+            {
+              "skill_id": 3199836,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "香火诀",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950013:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199837,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "解天书",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950014:1"
+              ],
+              "card_grants": [
+                {
+                  "card_id": 990021,
+                  "card_name": "雨师福泽",
+                  "event": "OnDayStart",
+                  "count_expression": {
+                    "params": {
+                      "value": 1
+                    },
+                    "type": "Constant"
+                  },
+                  "tier_expression": {
+                    "params": {
+                      "source": "Carrier"
+                    },
+                    "type": "CurrentTier"
+                  },
+                  "conditions": [],
+                  "source_buff_id": 319983750
+                }
+              ]
+            },
+            {
+              "skill_id": 3199838,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "祭天仪",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950015:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "依依",
+      "faction_id": 1001,
+      "faction": "玄机",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 11004,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_11004",
+          "name": "依依",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_11004",
+          "description": "人间多少分飞燕，一曲都教共白头",
+          "sort_order": 204,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_TIANGONG_CITY",
+            "CLIENT_XIANYI_TAG_MECHANIST"
+          ],
+          "tags": [
+            "玄机",
+            "机关匠师"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940006:2",
+          "content_revision": "hero-content-20261126-skill-tier-scaling-v1",
+          "skill_stages": [
+            {
+              "skill_id": 3199839,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "柳下弄影",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950016:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199840,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "折柳成双",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950017:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199815,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "柳风催阵",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950018:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "灵芝",
+      "faction_id": 1002,
+      "faction": "剑心",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 12001,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_12001",
+          "name": "灵芝",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_12001",
+          "description": "辞别旧山野，心结不了情",
+          "sort_order": 10,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_CANGLAN_SWORD_SECT"
+          ],
+          "tags": [
+            "剑心"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940001:2",
+          "content_revision": "hero-content-20261118-card100150-main-11ea1c-skill-acquire-tid-luw-ench-20261124",
+          "skill_stages": [
+            {
+              "skill_id": 3199828,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "买药钱",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950001:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199848,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "换骨方",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950002:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199849,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "闻道方",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950003:1"
+              ],
+              "card_grants": [
+                {
+                  "card_id": 990023,
+                  "card_name": "闻道灵液",
+                  "event": "OnSkillAcquired",
+                  "count_expression": {
+                    "params": {
+                      "value": 2
+                    },
+                    "type": "Constant"
+                  },
+                  "tier_expression": {
+                    "params": {
+                      "value": 4
+                    },
+                    "type": "Constant"
+                  },
+                  "conditions": [
+                    {
+                      "type": "And",
+                      "parameters": {
+                        "conditions": [
+                          {
+                            "params": {
+                              "left": {
+                                "params": {
+                                  "field": "skillId"
+                                },
+                                "type": "EventValue"
+                              },
+                              "op": "Equal",
+                              "right": {
+                                "params": {
+                                  "value": 3199849
+                                },
+                                "type": "Constant"
+                              }
+                            },
+                            "type": "Compare"
+                          },
+                          {
+                            "params": {
+                              "left": {
+                                "params": {
+                                  "field": "oldTier"
+                                },
+                                "type": "EventValue"
+                              },
+                              "op": "Equal",
+                              "right": {
+                                "params": {
+                                  "value": 0
+                                },
+                                "type": "Constant"
+                              }
+                            },
+                            "type": "Compare"
+                          },
+                          {
+                            "params": {
+                              "left": {
+                                "params": {
+                                  "ruleId": "on_skill_acquired_spawn_or_create",
+                                  "scope": "Game"
+                                },
+                                "type": "CurrentRuleTriggerCount"
+                              },
+                              "op": "Less",
+                              "right": {
+                                "params": {
+                                  "value": 1
+                                },
+                                "type": "Constant"
+                              }
+                            },
+                            "type": "Compare"
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "source_buff_id": 319984950
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "亭长老",
+      "faction_id": 1002,
+      "faction": "剑心",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 12002,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_12002",
+          "name": "亭长老",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_12002",
+          "description": "寒霜持律令，玉暖寸心间",
+          "sort_order": 11,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_CANGLAN_SWORD_SECT",
+            "CLIENT_XIANYI_TAG_MERFOLK"
+          ],
+          "tags": [
+            "剑心",
+            "鲛人"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940003:2",
+          "content_revision": "hero-content-20261125-batchd-3199831-3199833-3199840-v1",
+          "skill_stages": [
+            {
+              "skill_id": 3199804,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "戒尺威",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950007:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199831,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "百灵契",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950008:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199832,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "独镇山门",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950009:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "姜澄",
+      "faction_id": 1002,
+      "faction": "剑心",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 12003,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_12003",
+          "name": "姜澄",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_12003",
+          "description": "剑心道统，太一门现任剑道首席，世间遗存寥寥的鲛人遗族。\n因兄长疑案未解，水件子旧事又起波澜，纵使年少，仍自请下山，踏上寻真之旅。\n\n澄心剑魄，破妄寻真",
+          "sort_order": 201,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_CANGLAN_SWORD_SECT",
+            "CLIENT_XIANYI_TAG_MERFOLK"
+          ],
+          "tags": [
+            "剑心",
+            "鲛人"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940004:2",
+          "content_revision": "hero-content-20261126-skill-tier-scaling-v1",
+          "skill_stages": [
+            {
+              "skill_id": 3199833,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "复仇之剑",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950010:1"
+              ],
+              "card_grants": [
+                {
+                  "card_id": 990020,
+                  "card_name": "复仇之剑",
+                  "event": "OnSkillAcquired",
+                  "count_expression": {
+                    "params": {
+                      "value": 1
+                    },
+                    "type": "Constant"
+                  },
+                  "tier_expression": {
+                    "params": {
+                      "value": 4
+                    },
+                    "type": "Constant"
+                  },
+                  "conditions": [
+                    {
+                      "type": "And",
+                      "parameters": {
+                        "conditions": [
+                          {
+                            "params": {
+                              "left": {
+                                "params": {
+                                  "field": "skillId"
+                                },
+                                "type": "EventValue"
+                              },
+                              "op": "Equal",
+                              "right": {
+                                "params": {
+                                  "value": 3199833
+                                },
+                                "type": "Constant"
+                              }
+                            },
+                            "type": "Compare"
+                          },
+                          {
+                            "params": {
+                              "left": {
+                                "params": {
+                                  "field": "oldTier"
+                                },
+                                "type": "EventValue"
+                              },
+                              "op": "Equal",
+                              "right": {
+                                "params": {
+                                  "value": 0
+                                },
+                                "type": "Constant"
+                              }
+                            },
+                            "type": "Compare"
+                          },
+                          {
+                            "params": {
+                              "left": {
+                                "params": {
+                                  "ruleId": "on_fight_start_sleeve_gun",
+                                  "scope": "Game"
+                                },
+                                "type": "CurrentRuleTriggerCount"
+                              },
+                              "op": "Less",
+                              "right": {
+                                "params": {
+                                  "value": 1
+                                },
+                                "type": "Constant"
+                              }
+                            },
+                            "type": "Compare"
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "source_buff_id": 319983350
+                }
+              ]
+            },
+            {
+              "skill_id": 3199834,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "澄心之剑",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950011:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199835,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "沧澜之剑",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950012:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "钟锦",
+      "faction_id": 1003,
+      "faction": "通宝",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 13001,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_13001",
+          "name": "钟锦",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_13001",
+          "description": "此间有锦鲤，年年富有余",
+          "sort_order": 12,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_WANBAO_HOUSE",
+            "CLIENT_XIANYI_TAG_YOUNG_MASTER"
+          ],
+          "tags": [
+            "通宝",
+            "少东家"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940012:1",
+          "content_revision": "hero-content-20261118-card100150-main-11ea1c-zhongjin-tid-luw-ench-20261124",
+          "skill_stages": [
+            {
+              "skill_id": 3199853,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "锦鲤签",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950034:1"
+              ],
+              "card_grants": [
+                {
+                  "card_id": 100135,
+                  "card_name": "雷纹钱",
+                  "event": "OnDayStart",
+                  "count_expression": {
+                    "params": {
+                      "value": 1
+                    },
+                    "type": "Constant"
+                  },
+                  "tier_expression": {
+                    "params": {
+                      "source": "Carrier"
+                    },
+                    "type": "CurrentTier"
+                  },
+                  "conditions": [],
+                  "source_buff_id": 319985350
+                }
+              ]
+            },
+            {
+              "skill_id": 3199854,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "损益盈虚",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950035:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199855,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "六六大顺",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950036:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "万重山",
+      "faction_id": 1003,
+      "faction": "通宝",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 13002,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_13002",
+          "name": "万重山",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_13002",
+          "description": "长鲸吞海，重山不越",
+          "sort_order": 13,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_WANBAO_HOUSE",
+            "CLIENT_XIANYI_TAG_YOUNG_MASTER"
+          ],
+          "tags": [
+            "通宝",
+            "少东家"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940008:2",
+          "content_revision": "hero-content-20261118-card100150-main-11ea1c-base-tid-luw-ench-20261124",
+          "skill_stages": [
+            {
+              "skill_id": 3199819,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "万贯",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950022:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199842,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "武库",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950023:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199843,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "化凡为宝",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950024:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "万琳琅",
+      "faction_id": 1003,
+      "faction": "通宝",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 13003,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_13003",
+          "name": "万琳琅",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_13003",
+          "description": "纵有千金，此情脉脉谁诉？",
+          "sort_order": 14,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_WANBAO_HOUSE",
+            "CLIENT_XIANYI_TAG_YOUNG_MASTER"
+          ],
+          "tags": [
+            "通宝",
+            "少东家"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940010:2",
+          "content_revision": "hero-content-20261125-skill3199846-truffle-value-bonus-v1",
+          "skill_stages": [
+            {
+              "skill_id": 3199825,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "千金方",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950028:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199846,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "香玉壁",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950029:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199847,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "宴四方",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950030:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "玉夜叉",
+      "faction_id": 1003,
+      "faction": "通宝",
+      "initial_hp": 350,
+      "outfits": [
+        {
+          "id": 13004,
+          "name_key": "CLIENT_CFG_OUTFIT_NAME_13004",
+          "name": "玉夜叉",
+          "description_key": "CLIENT_CFG_OUTFIT_DESCRIPTION_13004",
+          "description": "夜叉眼如玉，白刃血无痕",
+          "sort_order": 206,
+          "tag_keys": [
+            "CLIENT_XIANYI_TAG_WANBAO_HOUSE"
+          ],
+          "tags": [
+            "通宝"
+          ],
+          "icon": "",
+          "battle_prefab": "",
+          "profile_key": "940009:2",
+          "content_revision": "hero-content-20261126-skill-tier-scaling-v1",
+          "skill_stages": [
+            {
+              "skill_id": 3199822,
+              "initial_tier": 2,
+              "max_tier": 4,
+              "stage": 1,
+              "skill_name": "蓄杀",
+              "initial_tier_name": "中阶",
+              "rule_keys": [
+                "950025:1"
+              ],
+              "card_grants": []
+            },
+            {
+              "skill_id": 3199844,
+              "initial_tier": 3,
+              "max_tier": 4,
+              "stage": 2,
+              "skill_name": "黑水门路",
+              "initial_tier_name": "高阶",
+              "rule_keys": [
+                "950026:1"
+              ],
+              "card_grants": [
+                {
+                  "card_id": 990022,
+                  "card_name": "青蚨蜕",
+                  "event": "OnDayStart",
+                  "count_expression": {
+                    "params": {
+                      "value": 1
+                    },
+                    "type": "Constant"
+                  },
+                  "tier_expression": {
+                    "type": "CurrentTier"
+                  },
+                  "conditions": [],
+                  "source_buff_id": 319984450
+                }
+              ]
+            },
+            {
+              "skill_id": 3199845,
+              "initial_tier": 4,
+              "max_tier": 4,
+              "stage": 3,
+              "skill_name": "黑水来货",
+              "initial_tier_name": "神阶",
+              "rule_keys": [
+                "950027:1"
+              ],
+              "card_grants": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "event_rules": [
+    {
+      "record_key": "950001:1",
+      "id": 950001,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-10001-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 1
+    },
+    {
+      "record_key": "950002:1",
+      "id": 950002,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-10001-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 2
+    },
+    {
+      "record_key": "950003:1",
+      "id": 950003,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-10001-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 3
+    },
+    {
+      "record_key": "950004:1",
+      "id": 950004,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-12001-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 4
+    },
+    {
+      "record_key": "950005:1",
+      "id": 950005,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-12001-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 5
+    },
+    {
+      "record_key": "950006:1",
+      "id": 950006,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-12001-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 6
+    },
+    {
+      "record_key": "950007:1",
+      "id": 950007,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-12002-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 7
+    },
+    {
+      "record_key": "950008:1",
+      "id": 950008,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-12002-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 8
+    },
+    {
+      "record_key": "950009:1",
+      "id": 950009,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-12002-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 9
+    },
+    {
+      "record_key": "950010:1",
+      "id": 950010,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-12003-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 10
+    },
+    {
+      "record_key": "950011:1",
+      "id": 950011,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-12003-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 11
+    },
+    {
+      "record_key": "950012:1",
+      "id": 950012,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-12003-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 12
+    },
+    {
+      "record_key": "950013:1",
+      "id": 950013,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-11001-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 13
+    },
+    {
+      "record_key": "950014:1",
+      "id": 950014,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11001-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 14
+    },
+    {
+      "record_key": "950015:1",
+      "id": 950015,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11001-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 15
+    },
+    {
+      "record_key": "950016:1",
+      "id": 950016,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-11002-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 16
+    },
+    {
+      "record_key": "950017:1",
+      "id": 950017,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11002-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 17
+    },
+    {
+      "record_key": "950018:1",
+      "id": 950018,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11002-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 18
+    },
+    {
+      "record_key": "950019:1",
+      "id": 950019,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-11003-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 19
+    },
+    {
+      "record_key": "950020:1",
+      "id": 950020,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11003-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 20
+    },
+    {
+      "record_key": "950021:1",
+      "id": 950021,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11003-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 21
+    },
+    {
+      "record_key": "950022:1",
+      "id": 950022,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-13001-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 22
+    },
+    {
+      "record_key": "950023:1",
+      "id": 950023,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13001-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 23
+    },
+    {
+      "record_key": "950024:1",
+      "id": 950024,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13001-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 24
+    },
+    {
+      "record_key": "950025:1",
+      "id": 950025,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-13002-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 25
+    },
+    {
+      "record_key": "950026:1",
+      "id": 950026,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13002-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 26
+    },
+    {
+      "record_key": "950027:1",
+      "id": 950027,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13002-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 27
+    },
+    {
+      "record_key": "950028:1",
+      "id": 950028,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-13003-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 28
+    },
+    {
+      "record_key": "950029:1",
+      "id": 950029,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13003-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 29
+    },
+    {
+      "record_key": "950030:1",
+      "id": 950030,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13003-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 30
+    },
+    {
+      "record_key": "950031:1",
+      "id": 950031,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-11001-chu-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 31
+    },
+    {
+      "record_key": "950032:1",
+      "id": 950032,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11001-chu-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 32
+    },
+    {
+      "record_key": "950033:1",
+      "id": 950033,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-11001-chu-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 33
+    },
+    {
+      "record_key": "950034:1",
+      "id": 950034,
+      "revision": 1,
+      "priority": 0,
+      "purpose": 1,
+      "event_type": 1,
+      "required_day": 1,
+      "required_level": 0,
+      "first_level_up_only": false,
+      "grant_mode": 1,
+      "tier_mode": 1,
+      "tier_value": 0,
+      "qualification_group": "hero-roster-13001-zhongjin-acquire",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 0,
+      "appearance_modes_raw": 3,
+      "ascension_order": 34
+    },
+    {
+      "record_key": "950035:1",
+      "id": 950035,
+      "revision": 1,
+      "priority": 1,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 7,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13001-zhongjin-stage2",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 2,
+      "appearance_modes_raw": 3,
+      "ascension_order": 35
+    },
+    {
+      "record_key": "950036:1",
+      "id": 950036,
+      "revision": 1,
+      "priority": 2,
+      "purpose": 3,
+      "event_type": 2,
+      "required_day": 0,
+      "required_level": 11,
+      "first_level_up_only": false,
+      "grant_mode": 2,
+      "tier_mode": 2,
+      "tier_value": 1,
+      "qualification_group": "hero-roster-13001-zhongjin-stage3",
+      "repeat_scope": 1,
+      "max_count": 1,
+      "decline_policy": 1,
+      "reward_group_id": 0,
+      "replacement_stage": 3,
+      "appearance_modes_raw": 3,
+      "ascension_order": 36
+    }
+  ],
+  "source_hashes": {
+    "heroes/tb_hero_character.bytes": "a43ebe5600d497c352e43278bb3a76cbae7d86daae1f77f99f79c3d2da0d4d38",
+    "heroes/tb_hero_faction.bytes": "43f7306366dcfd20505454f785ccb5d6f44558aa1a0e961e67ffe46741bcfb8c",
+    "heroes/tb_hero_skill_event_rule.bytes": "52e6ea6156e7435645c79ddb964235d2b9889c78ecdade9d633748afa417bb1a",
+    "heroes/tb_hero_skill_profile.bytes": "f4b4214cd5497f90bb74415a53784af0b7e50af69a35cfa6c5dea3ab434a6bba",
+    "heroes/tb_outfit.bytes": "f090bbe330939d42118acb07c6d093caeb0984935407dac05df8f55c4e58b81a",
+    "heroes/tbhero.bytes": "8e2565155057454dcd8204d5e400d016643b692a5840efa1e8c1e6f443035dbf",
+    "heroes/tbherolevelupoverride.bytes": "0e250399cc65d443c633c2e2c54ebffc719b085f203f1a4bd50854018402ab96",
+    "monsters/tbskill.bytes": "96dff2ea37eca99192d911d628f0e7313f74285f8e1a00308ec4bd64055fa7d7",
+    "client/tbcard.bytes": "bf4a238870b13dad1ae8fce25f72cd132b7b84b3d3e58bde889d2690f1542aa8",
+    "client/tbcomp.bytes": "ca370de488b92fb52c9ea6d4bc37a5d520f73a8cf67642f3120f96c0ffff3f8b",
+    "client/tbbufflogic.bytes": "247da9ad31e8c047a3888a7a5b4e777c72fd30ab239dfe242693bcd05331230b",
+    "client/tblang.bytes": "beb5672d299c7faeec20bcf8f99d3334e234bc391b291a74d2ca039ff4fe8120",
+    "client/types.txt": "7c6c7a6576c6c45f21d2895457d5e2e960498f5850528570208b504490b032fc",
+    "client/buff_logic.bin.bytes": "cfa139a9fd444ff78ea681c411ee6b2aa274ef855ffa67f36e7f5acbde284111"
+  }
+}

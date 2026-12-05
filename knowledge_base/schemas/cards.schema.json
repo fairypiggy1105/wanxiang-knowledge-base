@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "万象奇局全量卡牌 v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "game", "game_version", "scope", "factions", "source", "source_date", "source_hashes", "card_count", "atlas_card_count", "fields", "effect_templates", "cards"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "game": {"const": "万象奇局"},
+    "game_version": {"$ref": "#/$defs/text"},
+    "scope": {"const": "client_card_table"},
+    "factions": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false,
+      "required": ["id", "name", "card_count", "atlas_flagged_count"],
+      "properties": {"id": {"$ref": "#/$defs/natural"}, "name": {"$ref": "#/$defs/text"}, "sect": {"$ref": "#/$defs/text"},
+        "card_count": {"$ref": "#/$defs/natural"}, "atlas_flagged_count": {"$ref": "#/$defs/natural"}}}},
+    "source": {"$ref": "#/$defs/text"},
+    "source_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "source_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "card_count": {"type": "integer", "minimum": 1},
+    "atlas_card_count": {"type": "integer", "minimum": 0},
+    "fields": {"$ref": "#/$defs/textMap"},
+    "effect_templates": {"type": "object", "propertyNames": {"pattern": "^[1-9][0-9]*$"}, "additionalProperties": {"type": "array", "items": {"$ref": "#/$defs/template"}}},
+    "cards": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/card"}}
+  },
+  "$defs": {
+    "id": {"type": "integer", "minimum": 1},
+    "tierNumber": {"type": "integer", "minimum": 1, "maximum": 4},
+    "number": {"type": "number", "minimum": -1000000000, "maximum": 1000000000},
+    "nonNegative": {"type": "number", "minimum": 0, "maximum": 1000000000},
+    "natural": {"type": "integer", "minimum": 0, "maximum": 1000000000},
+    "text": {"type": "string", "minLength": 1},
+    "texts": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "textMap": {"type": "object", "additionalProperties": {"$ref": "#/$defs/text"}},
+    "group": {"enum": ["active", "passive", "mission"]},
+    "stats": {
+      "type": "object",
+      "properties": {
+        "cooldown_seconds": {"$ref": "#/$defs/nonNegative"},
+        "multicast": {"$ref": "#/$defs/natural"},
+        "crit_chance_percent": {"$ref": "#/$defs/number"},
+        "lingyun_capacity": {"$ref": "#/$defs/natural"},
+        "buy_price_gold": {"$ref": "#/$defs/natural"},
+        "sell_value_gold": {"$ref": "#/$defs/natural"}
+      },
+      "additionalProperties": {"$ref": "#/$defs/number"}
+    },
+    "effects": {
+      "type": "object", "additionalProperties": false,
+      "properties": {"active": {"$ref": "#/$defs/texts"}, "passive": {"$ref": "#/$defs/texts"}, "mission": {"$ref": "#/$defs/texts"}}
+    },
+    "template": {
+      "type": "object", "additionalProperties": false, "required": ["display", "text_key", "text"],
+      "properties": {"display": {"enum": ["active", "passive", "mission", "other"]}, "text_key": {"type": "string"}, "text": {"type": "string"}}
+    },
+    "attributeRule": {
+      "type": "object", "additionalProperties": false,
+      "required": ["attribute", "client_attribute", "source_buff_id", "rule", "event", "mode", "lifetime", "conditional", "status"],
+      "properties": {
+        "attribute": {"$ref": "#/$defs/text"}, "client_attribute": {"$ref": "#/$defs/text"},
+        "source_buff_id": {"$ref": "#/$defs/id"}, "rule": {"$ref": "#/$defs/text"},
+        "event": {"$ref": "#/$defs/text"}, "mode": {"$ref": "#/$defs/text"}, "lifetime": {"type": ["string", "null"]},
+        "conditional": {"type": "boolean"}, "status": {"enum": ["static", "dynamic", "text_only"]},
+        "input": {"$ref": "#/$defs/number"}, "input_basis": {"enum": ["component", "static_baseline", "zero_contribution"]},
+        "operand": {"type": ["number", "string"]}, "result": {"$ref": "#/$defs/number"}, "reason": {"$ref": "#/$defs/text"}
+      }
+    },
+    "modifier": {
+      "type": "object", "additionalProperties": false, "required": ["source_buff_id", "rule", "event", "mode", "operation", "status"],
+      "properties": {
+        "source_buff_id": {"$ref": "#/$defs/id"}, "target_buff_id": {"$ref": "#/$defs/id"},
+        "rule": {"$ref": "#/$defs/text"}, "event": {"$ref": "#/$defs/text"}, "mode": {"$ref": "#/$defs/text"},
+        "operation": {"type": ["string", "null"]}, "parameter": {"$ref": "#/$defs/text"}, "factor": {"$ref": "#/$defs/number"},
+        "stat": {"$ref": "#/$defs/text"}, "attribute": {"$ref": "#/$defs/text"},
+        "status": {"enum": ["resolved_parameter", "text_only"]}, "reason": {"$ref": "#/$defs/text"}
+      }
+    },
+    "effectChange": {
+      "type": "object", "additionalProperties": false, "required": ["source_buff_id", "text_key", "group", "before", "after"],
+      "properties": {"source_buff_id": {"$ref": "#/$defs/id"}, "text_key": {"$ref": "#/$defs/text"}, "group": {"$ref": "#/$defs/group"}, "before": {"$ref": "#/$defs/text"}, "after": {"$ref": "#/$defs/text"}}
+    },
+    "effectImpact": {
+      "type": "object", "additionalProperties": false, "required": ["source_buff_id", "text_key", "attribute"],
+      "properties": {"source_buff_id": {"$ref": "#/$defs/id"}, "text_key": {"$ref": "#/$defs/text"}, "attribute": {"$ref": "#/$defs/text"}}
+    },
+    "refinement": {
+      "type": "object", "additionalProperties": false, "required": ["effects", "added_operations"],
+      "properties": {
+        "effects": {"$ref": "#/$defs/effects"}, "added_operations": {"$ref": "#/$defs/texts"},
+        "modified_stats": {"$ref": "#/$defs/stats"}, "modified_dynamic_stats": {"$ref": "#/$defs/textMap"},
+        "attribute_rules": {"type": "array", "items": {"$ref": "#/$defs/attributeRule"}},
+        "effect_modifiers": {"type": "array", "items": {"$ref": "#/$defs/modifier"}},
+        "modified_base_effects": {"$ref": "#/$defs/effects"},
+        "base_effect_changes": {"type": "array", "items": {"$ref": "#/$defs/effectChange"}},
+        "base_effect_impacts": {"type": "array", "items": {"$ref": "#/$defs/effectImpact"}}
+      }
+    },
+    "tier": {
+      "type": "object", "additionalProperties": false,
+      "required": ["tier", "tier_name", "stats", "component_stats", "effects", "refinements"],
+      "properties": {
+        "tier": {"$ref": "#/$defs/tierNumber"}, "tier_name": {"enum": ["低阶", "中阶", "高阶", "神阶"]},
+        "stats": {"$ref": "#/$defs/stats"}, "component_stats": {"$ref": "#/$defs/stats"}, "effects": {"$ref": "#/$defs/effects"},
+        "dynamic_stats": {"$ref": "#/$defs/textMap"},
+        "refinements": {"type": "object", "additionalProperties": {"$ref": "#/$defs/refinement"}},
+        "attribute_rules": {"type": "array", "items": {"$ref": "#/$defs/attributeRule"}}
+      }
+    },
+    "card": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "name", "faction_id", "name_key", "atlas_visible", "size", "slots", "types", "keywords", "minimum_tier", "tiers", "effect_sources"],
+      "properties": {
+        "faction_id": {"$ref": "#/$defs/natural"}, "name_key": {"$ref": "#/$defs/text"},
+        "id": {"$ref": "#/$defs/id"}, "name": {"$ref": "#/$defs/text"}, "atlas_visible": {"type": "boolean"},
+        "size": {"enum": ["小型", "中型", "大型"]}, "slots": {"type": "integer", "minimum": 1, "maximum": 3},
+        "types": {"$ref": "#/$defs/texts"}, "keywords": {"$ref": "#/$defs/texts"},
+        "minimum_tier": {"$ref": "#/$defs/tierNumber"}, "tiers": {"type": "array", "minItems": 1, "maxItems": 4, "items": {"$ref": "#/$defs/tier"}},
+        "effect_sources": {
+          "type": "object", "additionalProperties": false, "required": ["base", "refinements"],
+          "properties": {"base": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "refinements": {"type": "object", "additionalProperties": {"$ref": "#/$defs/id"}}}
+        }
+      }
+    }
+  }
+}

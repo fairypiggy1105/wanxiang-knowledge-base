@@ -1,0 +1,144 @@
+TYPE Game.Cfg.EMerchantCandidateKind
+  value__
+  Unknown = 0
+  Item = 1
+  Encounter = 2
+  Reward = 3
+  Pve = 4
+  LevelUp = 5
+  LastChance = 6
+TYPE Game.Cfg.EMerchantCandidateModifierOperation
+  value__
+  Unknown = 0
+  WeightMultiplier = 1
+  ExcludeMerchant = 2
+  ReplaceCandidatePool = 3
+TYPE Game.Cfg.EMerchantEntryBonusEffect
+  value__
+  None = 0
+  MaxHpPct5_ShieldItemShieldPlus10 = 1
+  MaxHpPct5_HealItemHealPlus10 = 2
+  MaxHpPct5_RegenPlus5 = 3
+  IncomeMinus1 = 4
+  IncomePlus1 = 5
+  IncomePlus2 = 6
+  IncomePlus3 = 7
+  GoldPlus2 = 8
+  GoldPlus3 = 9
+  GoldPlus4 = 10
+  GoldPlus5 = 11
+  GoldPlus7 = 12
+  GoldPlus8 = 13
+  GoldPlus9 = 14
+  MaxHpPlus25 = 15
+  RegenPlus3 = 16
+  DayMaxHpPct10 = 17
+  DayHealItemHealPlus50 = 18
+  DayWeaponDamagePlus25 = 19
+  NextCombatShieldLevelTimes100 = 20
+  RegenPlusLevel = 21
+  MaxHpPlusLevelTimes20 = 22
+  GoldByOwnedType_Companion2_Weapon2_Tool2_Property6 = 23
+  RegenPlusDoubleLv = 24
+  GoldMinus1 = 25
+  GoldMinus5 = 26
+  GoldMinus4 = 27
+  GoldMinus10 = 28
+  GoldWin1 = 29
+  ExpLostMonster1 = 30
+  PrestigeLostPlayer2 = 31
+  LeftWeapenCritPlus25 = 32
+  AllWeapenPlus10 = 33
+  LeftWeapenUp = 34
+  LeftWeapenBuff = 35
+  GoldMinus20 = 36
+  ExpPlus2AndMaxHpMore10 = 37
+  LeftLandUp = 38
+  AllTheValuePlus10NoBox = 39
+  IncomeDouble = 40
+  LeftmostCompanionBuff = 41
+  LeftmostFerociousBuff = 42
+  LeftmostVitalShieldBuff = 43
+TYPE Game.Cfg.EMerchantExitType
+  value__
+  Unknown = 0
+  Auto = 1
+  Manual = 2
+TYPE Game.Cfg.EMerchantGoodsType
+  value__
+  Unknown = 0
+  Item = 1
+  Card = 2
+  Event = 3
+  Merchant = 4
+  Skill = 5
+  Enchantment = 6
+  Upgrade = 7
+  Transformer = 8
+TYPE Game.Cfg.EMerchantOperationType
+  value__
+  Unknown = 0
+  Buy = 1
+  Refresh = 2
+TYPE Game.Cfg.EMerchantOptionSource
+  value__
+  GoodsPool = 1
+  PveEventPool = 2
+  EffectOnly = 3
+TYPE Game.Cfg.EMerchantRequestType
+  value__
+  Unknown = 0
+  Hourly = 1
+  Pve = 2
+  LevelUp = 3
+  LastChance = 4
+  DayStartActivity = 5
+  Ascension = 6
+TYPE Game.Cfg.EMerchantType
+  value__
+  Unknown = 0
+  Item = 1
+  Encounter = 2
+  Reward = 3
+  Nested = 8
+  LastChance = 9
+  PveEvent = 20
+  LevelUpReward = 30
+  BonusEncounter = 100
+TYPE Game.Cfg.EQueryDuplicateMode
+  value__
+  None = 0
+  GoodId = 1
+  RelatedId = 2
+TYPE Game.Cfg.EQueryExhaustedPolicy
+  value__
+  Unknown = 0
+  FailBatch = 1
+  SkipResult = 2
+  FallbackQuery = 3
+  AllowDuplicate = 4
+  StopWhenVolumeFull = 5
+TYPE Game.Cfg.EQueryModifierOperation
+  value__
+  Unknown = 0
+  AddResultIds = 1
+  RemoveResultIds = 2
+  WeightMultiplier = 3
+TYPE Game.Cfg.EQueryQualityPolicy
+  value__
+  None = 0
+  Fixed = 1
+  DayControlled = 2
+  InheritMerchant = 3
+TYPE Game.Cfg.EQueryResultType
+  value__
+  Unknown = 0
+  QueryTemplate = 1
+  GoodsPool = 2
+  FixedGoods = 3
+  Effect = 4
+TYPE Game.Cfg.EQuerySelectMode
+  value__
+  Unknown = 0
+  Random = 1
+  Ordered = 2

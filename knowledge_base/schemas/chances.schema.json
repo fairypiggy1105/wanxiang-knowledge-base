@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "万象奇局机缘图鉴 v1",
+  "type": "object",
+  "required": ["schema_version", "game", "game_version", "source_date", "counts", "source_hashes", "entrance_groups", "unlock_items", "unlock_stages", "ascension_entries", "modes"],
+  "properties": {
+    "schema_version": {"const": 1}, "game": {"const": "万象奇局"}, "game_version": {"type": "string", "minLength": 1},
+    "source_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "counts": {"type": "object", "required": ["atlas", "regular_configs", "ascension_configs"], "additionalProperties": {"type": "integer", "minimum": 0}},
+    "source_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+    "entrance_groups": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "object", "required": ["id", "name", "atlas_ids"],
+      "properties": {"id": {"type": "integer", "minimum": 1, "maximum": 6}, "name": {"type": "string", "minLength": 1}, "atlas_ids": {"$ref": "#/$defs/ids"}}}},
+    "unlock_items": {"$ref": "#/$defs/records"}, "unlock_stages": {"$ref": "#/$defs/records"}, "ascension_entries": {"$ref": "#/$defs/records"},
+    "modes": {"type": "object", "required": ["regular", "ascension"], "properties": {
+      "regular": {"$ref": "#/$defs/mode"}, "ascension": {"$ref": "#/$defs/mode"}}, "additionalProperties": false}
+  },
+  "$defs": {
+    "ids": {"type": "array", "items": {"type": "integer", "minimum": 1}},
+    "records": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {"id": {"type": "integer", "minimum": 0}}}},
+    "chance": {"type": "object", "required": ["id", "name", "description", "story", "experience", "atlas_visible", "entrance_icon_type", "faction_labels", "goods_pool_ids", "pve_event_pool", "flow_ids", "supplemental_query_slots"],
+      "properties": {"id": {"type": "integer", "minimum": 1}, "name": {"type": "string"}, "description": {"type": "string"}, "story": {"type": "string"},
+        "experience": {"type": "integer"}, "atlas_visible": {"type": "boolean"}, "entrance_icon_type": {"type": "integer"},
+        "faction_labels": {"type": "array", "items": {"type": "string"}}, "goods_pool_ids": {"$ref": "#/$defs/ids"},
+        "pve_event_pool": {"$ref": "#/$defs/ids"}, "flow_ids": {"$ref": "#/$defs/ids"}, "supplemental_query_slots": {"$ref": "#/$defs/records"}}},
+    "mode": {"type": "object", "required": ["chances", "goods_pools", "goods", "encounter_flows", "supplemental_combat"],
+      "properties": {"chances": {"type": "array", "items": {"$ref": "#/$defs/chance"}}, "goods_pools": {"$ref": "#/$defs/records"},
+        "goods": {"$ref": "#/$defs/records"}, "encounter_flows": {"$ref": "#/$defs/records"},
+        "supplemental_combat": {"type": "object", "additionalProperties": {"$ref": "#/$defs/records"}}}}
+  }
+}

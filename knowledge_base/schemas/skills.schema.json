@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "万象奇局功法图鉴 v1",
+  "type": "object",
+  "required": ["schema_version", "game", "game_version", "source_date", "scope", "counts", "source_hashes", "factions", "skills"],
+  "properties": {
+    "schema_version": {"const": 1}, "game": {"const": "万象奇局"},
+    "game_version": {"type": "string"}, "source_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "scope": {"const": "client_skill_table"},
+    "counts": {"type": "object", "required": ["skills", "tiers"], "additionalProperties": {"type": "integer", "minimum": 0}},
+    "source_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+    "factions": {"type": "array", "items": {"$ref": "#/$defs/factionIndex"}},
+    "skills": {"type": "array", "items": {"$ref": "#/$defs/skill"}}
+  },
+  "$defs": {
+    "id": {"type": "integer", "minimum": 1},
+    "tierNum": {"type": "integer", "minimum": 1, "maximum": 4},
+    "tierName": {"enum": ["低阶", "中阶", "高阶", "神阶"]},
+    "ids": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+    "factionIndex": {
+      "type": "object", "required": ["id", "name", "visible_skill_ids", "hidden_skill_ids"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "name": {"type": ["string", "null"]},
+        "visible_skill_ids": {"$ref": "#/$defs/ids"}, "hidden_skill_ids": {"$ref": "#/$defs/ids"}}
+    },
+    "skill": {
+      "type": "object",
+      "required": ["id", "name", "name_key", "faction_ids", "atlas_visible", "minimum_tier", "minimum_tier_name", "atlas_price_gold", "tags", "icon", "description_key", "description_template", "source_buff_ids", "tiers"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "name": {"type": "string", "minLength": 1}, "name_key": {"type": "string", "minLength": 1},
+        "faction_ids": {"$ref": "#/$defs/ids"}, "atlas_visible": {"type": "boolean"},
+        "minimum_tier": {"$ref": "#/$defs/tierNum"}, "minimum_tier_name": {"$ref": "#/$defs/tierName"},
+        "atlas_price_gold": {"type": "integer", "minimum": 0}, "icon": {"type": "string"},
+        "tags": {"type": "array", "items": {"type": "object", "required": ["id", "code"], "properties": {"id": {"type": "integer", "minimum": 0}, "code": {"type": "string"}}}},
+        "description_key": {"type": "string", "minLength": 1}, "description_template": {"type": "string", "minLength": 1},
+        "source_buff_ids": {"$ref": "#/$defs/ids"}, "tiers": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/tier"}},
+        "additional_tier_values": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/tierValue"}}
+      }
+    },
+    "tier": {
+      "type": "object", "required": ["tier", "tier_name", "effects"],
+      "properties": {"tier": {"$ref": "#/$defs/tierNum"}, "tier_name": {"$ref": "#/$defs/tierName"},
+        "effects": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/effect"}}}
+    },
+    "effect": {
+      "type": "object", "required": ["kind", "text_key", "text", "original_template"],
+      "properties": {"kind": {"enum": ["active", "passive", "description"]}, "text_key": {"type": "string", "minLength": 1},
+        "text": {"type": "string", "minLength": 1}, "original_template": {"type": "string", "minLength": 1},
+        "source_buff_id": {"$ref": "#/$defs/id"}, "legacy_token_bindings": {"type": "object", "additionalProperties": {"type": "string"}}}
+    },
+    "tierValue": {
+      "type": "object", "required": ["buff_id", "value_key", "tier", "value"],
+      "properties": {"buff_id": {"$ref": "#/$defs/id"}, "value_key": {"type": "string"},
+        "tier": {"type": "integer", "minimum": 5}, "value": {"type": "number"}}
+    }
+  }
+}
